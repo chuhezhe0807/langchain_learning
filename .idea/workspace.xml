@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="49ebf7d8-983c-450c-9fd0-8d5477215754" name="Changes" comment="learning: Model IO: 模型的调用;">
+    <list default="true" id="49ebf7d8-983c-450c-9fd0-8d5477215754" name="Changes" comment="learning: Model IO: Parser输出解析器的使用;">
+      <change afterPath="$PROJECT_DIR$/chapter03-chain/01-LCEL语法.ipynb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/chapter02-model IO/03-提示词模板.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/chapter02-model IO/03-提示词模板.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -162,7 +162,23 @@
       <option name="project" value="LOCAL" />
       <updated>1769094490344</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="learning: Model IO: example selectors 仅选取部分最相关的示例传入大模型，减少token消耗;">
+      <option name="closed" value="true" />
+      <created>1769436116520</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1769436116520</updated>
+    </task>
+    <task id="LOCAL-00003" summary="learning: Model IO: Parser输出解析器的使用;">
+      <option name="closed" value="true" />
+      <created>1769436162165</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1769436162165</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -170,7 +186,9 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="learning: Model IO: 模型的调用;" />
-    <option name="LAST_COMMIT_MESSAGE" value="learning: Model IO: 模型的调用;" />
+    <MESSAGE value="learning: Model IO: example selectors 仅选取部分最相关的示例传入大模型，减少token消耗;" />
+    <MESSAGE value="learning: Model IO: Parser输出解析器的使用;" />
+    <option name="LAST_COMMIT_MESSAGE" value="learning: Model IO: Parser输出解析器的使用;" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/LangChain_tutorial$Test.coverage" NAME="Test Coverage Results" MODIFIED="1768830224224" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
