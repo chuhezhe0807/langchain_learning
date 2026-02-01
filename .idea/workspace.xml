@@ -1,10 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="49ebf7d8-983c-450c-9fd0-8d5477215754" name="Changes" comment="learning: Agent;">
-      <change afterPath="$PROJECT_DIR$/chapter06-Agent/02-Summary_Website.py" afterDir="false" />
+    <list default="true" id="49ebf7d8-983c-450c-9fd0-8d5477215754" name="Changes" comment="learning: Agent 调用工具;">
+      <change afterPath="$PROJECT_DIR$/chapter07-RAG/01-loader.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter07-RAG/02-TextSplitter.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter07-RAG/asset/load/0124 浏览器渲染原理.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter07-RAG/asset/load/ai.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter07-RAG/asset/load/json.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter07-RAG/asset/load/langchain_Pdf.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter07-RAG/asset/load/langchain_text-gbk.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chapter07-RAG/asset/load/langchain_text-utf8.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/chapter06-Agent/01-Agent与Tool.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/chapter06-Agent/01-Agent与Tool.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -45,7 +51,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "main",
-    "last_opened_file_path": "D:/WorkSpace_BackEnd/llm/LangChain-tutorial/chapter06-Agent",
+    "last_opened_file_path": "D:/WorkSpace_BackEnd/llm/LangChain-tutorial/chapter07-RAG/asset/load",
     "nodejs_package_manager_path": "npm",
     "settings.editor.selected.configurable": "terminal",
     "vue.rearranger.settings.migration": "true"
@@ -53,13 +59,14 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\WorkSpace_BackEnd\llm\LangChain-tutorial\chapter07-RAG\asset\load" />
       <recent name="D:\WorkSpace_BackEnd\llm\LangChain-tutorial\chapter06-Agent" />
       <recent name="D:\WorkSpace_BackEnd\llm\LangChain-tutorial" />
       <recent name="D:\WorkSpace_BackEnd\llm\LangChain-tutorial\chapter05-Tool\get_weather" />
       <recent name="D:\WorkSpace_BackEnd\llm\LangChain-tutorial\chapter05-Tool" />
-      <recent name="D:\WorkSpace_BackEnd\llm\LangChain-tutorial\chapter04-Memory" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\WorkSpace_BackEnd\llm\LangChain-tutorial\chapter07-RAG\asset\load" />
       <recent name="D:\WorkSpace_BackEnd\llm\LangChain-tutorial\chapter01-summary" />
     </key>
   </component>
@@ -245,7 +252,15 @@
       <option name="project" value="LOCAL" />
       <updated>1769696171922</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="learning: Agent 调用工具;">
+      <option name="closed" value="true" />
+      <created>1769936188456</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1769936188456</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -270,7 +285,8 @@
     <MESSAGE value="learning: Memory;" />
     <MESSAGE value="learning: Tool;" />
     <MESSAGE value="learning: Agent;" />
-    <option name="LAST_COMMIT_MESSAGE" value="learning: Agent;" />
+    <MESSAGE value="learning: Agent 调用工具;" />
+    <option name="LAST_COMMIT_MESSAGE" value="learning: Agent 调用工具;" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/LangChain_tutorial$02_Summary_Website.coverage" NAME="02-Summary_Website Coverage Results" MODIFIED="1769928538568" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/chapter06-Agent" />

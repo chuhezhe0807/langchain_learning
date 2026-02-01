@@ -1,0 +1,47 @@
+{
+  "person": [
+  {
+    "name": "张三123",
+    "age": 30,
+    "isStudent": false,
+    "hobbies": ["阅读", "游泳", "编程"],
+    "address": {
+    "street": "科技路",
+    "city": "北京",
+    "postalCode": "100000"
+    },
+    "married": null
+  },
+  {
+    "name": "lisa",
+    "age": 19,
+    "isStudent": false,
+    "hobbies": ["阅读1111", "游泳", "编程"],
+    "address": {
+    "street": "科技路",
+    "city": "北京",
+    "postalCode": "100000"
+    },
+    "married": true
+    }
+],
+  "company": {
+    "name": "百度",
+    "address": "中国",
+    "employees": [
+      {
+        "name": "张三",
+        "age": 30,
+        "isStudent": false,
+        "hobbies": ["阅读", "游泳", "编程"],
+        "address": {
+        "street": "科技路",
+        "city": "北京",
+        "postalCode": "100000"
+        },
+        "married": null
+      },
+      {}
+    ]
+  }
+}
